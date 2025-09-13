@@ -1,0 +1,89 @@
+.global-container {
+  max-width: 1200px;
+  margin: 0 auto;
+
+}
+.title-element {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+.buttons-global {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+.buttonElement {
+  width: 150px;
+  height: 40px;
+  border-radius: 12px; 
+  background-color: #3d3c48;
+  color: rgb(170, 170, 170);
+  font-size: 13px;
+  transition-duration: 0.2s;
+  
+}
+.secondButtonElement {
+  width: 80px;
+  height: 40px;
+  border-radius: 12px;
+  background-color: #3d3c48;
+  color: rgb(170, 170, 170);
+  font-size: 13px;
+  transition-duration: 0.2s;
+}
+.buttonBlue {
+  border: 1px solid #33e860; 
+}
+.buttonRed {
+  border: 1px solid #e83333; 
+}
+.buttonYellow {
+  border: 1px solid #e8ca33; 
+}
+.todo-global {
+  display: flex;
+  justify-content: center;
+  
+}
+.todo-element {
+  display: flex;
+  padding: 10px 15px;
+  width: 65vw;
+  height: 50px;
+  border-bottom: 0.5px solid rgb(255, 255, 255);
+  margin-bottom: 10px;
+  background-color: rgb(57, 57, 57);
+  color: white;
+
+}
+.formElement {
+  display: flex;
+  justify-content: space-between;
+  gap: 15vw;
+  align-items: center;
+}
+.inputElement {
+  width: 40vw;
+}
+
+
+.buttonBlue:hover {
+  background-color: #33e860;
+  color: white;
+
+}
+.buttonRed:hover {
+  background-color: #e83333;
+  color: white;
+}
+.buttonYellow:hover {
+  background-color: #e8ca33;
+  color: white;
+}
